@@ -1,13 +1,14 @@
 Welcome to the sample wiki!
 
 ```mermaid 
-
     sequenceDiagram
-    box Purple Alice & John
+    Browser->>A:Place Holder
+    participant Browser
+    box PCI Landing Zone
     participant A
     participant J
     end
-    box Another Group
+    box Customer Apps Landing Zone
     participant B
     participant C
     end
