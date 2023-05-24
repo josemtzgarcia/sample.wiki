@@ -2,17 +2,16 @@
 ```mermaid 
     sequenceDiagram
     Browser->>A: Place order 
-    A->>J: Hello John, how are you?
-    J->>A: Great!
-    A->>B: Hello Bob, how is Charly?
-    B->>C: Hello Charly, how are you?
+    Webapp Order->>Credit Card API: Place order
+    Credit Card API->>Acquisition API: Place order
+    Acquisition API->>Order Mediator API: Place order
     participant Browser
     box PCI Landing Zone
-    participant A
-    participant J
+    participant Webapp Order
+    participant Credit Card API
     end
     box Customer Apps Landing Zone
-    participant B
-    participant C
+    participant Acquisition API 
+    participant Order Mediator API
     end
 ```
