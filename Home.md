@@ -2,7 +2,11 @@ Welcome to the sample wiki!
 
 ```mermaid 
     sequenceDiagram
-    Browser->>A:Place Holder
+    Browser->>A: Place order 
+    A->>J: Hello John, how are you?
+    J->>A: Great!
+    A->>B: Hello Bob, how is Charly?
+    B->>C: Hello Charly, how are you?
     participant Browser
     box PCI Landing Zone
     participant A
@@ -12,9 +16,4 @@ Welcome to the sample wiki!
     participant B
     participant C
     end
-    A->>J: Hello John, how are you?
-    J->>A: Great!
-    A->>B: Hello Bob, how is Charly ?
-    B->>C: Hello Charly, how are you?
-
 ```
