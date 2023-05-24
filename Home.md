@@ -1,4 +1,3 @@
-Welcome to the sample wiki!
 
 ```mermaid 
     sequenceDiagram
